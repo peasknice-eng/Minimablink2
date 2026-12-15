@@ -1,5 +1,5 @@
 void setup() {
-  pinMode(2), OUTPUT);
+  pinMode(2, OUTPUT);
 }
 
 void loop() {
