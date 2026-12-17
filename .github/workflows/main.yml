@@ -12,7 +12,7 @@ jobs:
           arduino-cli core install arduino:renesas_uno
       - name: Compile Sketch to BIN
         run: |
-          arduino-cli compile --fqbn arduino:renesas_uno:minima --output-dir build blink/Localai.ino
+          arduino-cli compile --fqbn arduino:renesas_uno:minima --output-dir build Localai.ino
       - name: Upload BIN Artifact
         uses: actions/upload-artifact@v4
         with:
